@@ -13,6 +13,10 @@
   section[id] {
     scroll-margin-top: 92px;
   }
+
+  img {
+    content-visibility: auto;
+  }
 }
 
 @keyframes marquee {
@@ -30,5 +34,15 @@
   }
   100% {
     transform: translateX(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track {
+    animation: none !important;
+    transform: none !important;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 100%;
   }
 }
